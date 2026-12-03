@@ -11,8 +11,8 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/example/golang-example-api/internal/httpapi"
-	"github.com/example/golang-example-api/internal/task"
+	"github.com/mateusmpbr/golang-example-api/internal/httpapi"
+	"github.com/mateusmpbr/golang-example-api/internal/task"
 )
 
 func main() {

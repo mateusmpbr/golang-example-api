@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/example/golang-example-api/internal/task"
+	"github.com/mateusmpbr/golang-example-api/internal/task"
 )
 
 func newTestServer(t *testing.T) *httptest.Server {

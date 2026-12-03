@@ -9,7 +9,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/example/golang-example-api/internal/task"
+	"github.com/mateusmpbr/golang-example-api/internal/task"
 )
 
 // maxBodyBytes limita o tamanho do corpo das requisições.
